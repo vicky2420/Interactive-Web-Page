@@ -1,0 +1,207 @@
+body {
+  background-image: linear-gradient(rgba(0,0,0,0.527), rgba(0,0,0,0.5)), url(./WhatsApp\ Image\ .jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  overflow-y: hidden;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  margin: 10px;
+  color: white;
+}
+
+.logo {
+  position: relative;
+  font-size: 35px;
+  font-weight: bold;
+  color: #ff7200;
+}
+
+img{
+  position: absolute;
+  padding-left: 110px;
+  height: 20px;
+  width:25px;
+  opacity: 0.5;
+}
+
+.main {
+  display: flex;
+  gap: 40px;
+}
+
+.sub:hover {
+  background-color: whitesmoke;
+  color: #ff7200;
+}
+
+.search {
+  display: flex;
+}
+
+.search input {
+  padding: 8px;
+  height: 14px;
+  border: 1px solid #ff7200;
+  background-color: transparent;
+  border-radius: 5px 0 0 5px;
+  color: whitesmoke;
+}
+
+.search button {
+  padding: 8px 15px;
+  background: #ff7200;
+  color: white;
+  border: none;
+  border-radius: 0 5px 5px 0;
+}
+
+.paragraph {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 50px;
+  gap: 40px;
+}
+
+.content {
+  max-width: 600px;
+  color: white;
+}
+
+.content h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.develop {
+  color: #ff7200;
+}
+
+.course{ 
+  color: white;
+}
+
+.join {
+  padding: 10px 30px;
+  background: #ff7200;
+  color: black;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.login {
+  background-color: black;
+  padding: 30px;
+  border-radius: 10px;
+  width: 250px;
+  color: white;
+  text-align: center;
+}
+
+.login h2 {
+  text-align: center;
+  padding: 5px;
+  width: 100%;
+  color: #ff7200;
+  margin-bottom: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.login input,
+.button {
+  width: 100%;
+  padding: 10px;
+  background-color: transparent;
+  margin-bottom: 15px;
+  color: whitesmoke;
+}
+
+.button {
+  border-radius: 10px;
+  background: #ff7200;
+  color: black;
+}
+
+span {
+  color: #ff7200;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  body{
+    overflow: auto;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  img{
+    padding-top: 10px;
+    padding-left: 125px;
+    height: 20px;
+    width:25px;
+    opacity: 0.5;
+  }
+
+  .main {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .content h1{
+    padding-left: 80px;
+    align-items: center;
+    font-size: 30px;
+    word-spacing: 6px;
+  }
+
+  .develop{
+    padding-left: 20px;
+    align-items: center;
+    font-size: 30px;
+    word-spacing: 10px;
+  }
+
+  .course{
+    padding-left: 50px;
+    align-items: center;
+    font-size: 30px;
+    word-spacing: 10px;
+  }
+
+  .p{
+    padding-left: 30px;
+    align-items: center;
+    font-size: 18px;
+    word-spacing: 10px;
+  }
+
+  .join{
+    margin-left: 120px;
+  }
+
+  .paragraph {
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 20px;
+  }
+  
+  .login {
+    width: 65%;
+    margin-top: 30px;
+  }
+}
